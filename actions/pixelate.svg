@@ -1,0 +1,36 @@
+<svg height="256" width="256" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="linearGradient5729" gradientTransform="matrix(12.646418 0 0 12.323168 -84.999274 -77.465102)" gradientUnits="userSpaceOnUse" x1="18.180271" x2="15.672464" xlink:href="#linearGradient2911" y1="14.206214" y2="19.299807"/>
+    <linearGradient id="linearGradient2911">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="radialGradient5332" cx="10.275363" cy="14.151872" gradientUnits="userSpaceOnUse" r="2.60757" xlink:href="#linearGradient2911"/>
+    <radialGradient id="radialGradient27" cx="128" cy="128.13317" gradientTransform="matrix(1 0 0 1.0011953 0 -.153159)" gradientUnits="userSpaceOnUse" r="112">
+      <stop offset="0" stop-color="#808080" stop-opacity="0"/>
+      <stop offset=".25371677" stop-color="#808080" stop-opacity="0"/>
+      <stop offset=".29146749" stop-color="#808080"/>
+      <stop offset=".83119315" stop-color="#808080" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#808080" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="m128 16v224m-55.681548.26633-.318452-224.26633m112 224v-224m56 168h-224m0-56h224m0-56h-224" fill="none" stroke="url(#radialGradient27)" stroke-width="2"/>
+  <g transform="matrix(10.750226 0 0 10.750226 2.644021 6.100791)">
+    <circle cx="11.660776" cy="11.339223" fill="#000100" r="2.507431" stroke="#000100" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.48834"/>
+    <circle cx="11.660776" cy="11.339222" fill="#d3d7cf" r="2.558204"/>
+    <circle cx="11.389421" cy="12.480784" fill="url(#radialGradient5332)" r="2.174049" transform="matrix(1.1716595 0 0 1.1716595 -1.643933 -3.303914)"/>
+    <ellipse cx="130.17647" cy="128.98503" rx="19.56143" ry="19.061428" style="opacity:.822064;fill:none;stroke-width:15.4282;stroke-linecap:round;stroke-linejoin:round;stroke:url(#linearGradient5729)" transform="matrix(.0930213 0 0 .0930213 -.412015 -.650386)"/>
+  </g>
+  <rect fill="#d5ebff" fill-rule="evenodd" height="48" rx="4" stroke="#f4f9ff" stroke-linejoin="round" stroke-width="2" width="48" x="20" y="20"/>
+  <rect fill="#8fc5ff" fill-rule="evenodd" height="48" rx="4" stroke="#b7d3fc" stroke-linejoin="round" stroke-width="2" width="48" x="76" y="20"/>
+  <rect fill="#0081f6" fill-rule="evenodd" height="48" rx="4" stroke="#3083f7" stroke-linejoin="round" stroke-width="2" width="48" x="132" y="20"/>
+  <rect fill="#001638" fill-rule="evenodd" height="48" rx="4" stroke="#03377a" stroke-linejoin="round" stroke-width="2" width="48" x="188" y="20"/>
+  <rect fill="#005ada" fill-rule="evenodd" height="48" rx="4" stroke="#1876f7" stroke-linejoin="round" stroke-width="2" width="48" x="188" y="76"/>
+  <rect fill="#83a4ff" fill-rule="evenodd" height="48" rx="4" stroke="#c0d9fc" stroke-linejoin="round" stroke-width="2" width="48" x="188" y="132"/>
+  <rect fill="#00318e" fill-rule="evenodd" height="48" rx="4" stroke="#0553bf" stroke-linejoin="round" stroke-width="2" width="48" x="188" y="188"/>
+  <rect fill="#bdd8ff" fill-rule="evenodd" height="48" rx="4" stroke="#f1f6fe" stroke-linejoin="round" stroke-width="2" width="48" x="132" y="188"/>
+  <rect fill="#0065fe" fill-rule="evenodd" height="48" rx="4" stroke="#3a8af9" stroke-linejoin="round" stroke-width="2" width="48" x="76" y="188"/>
+  <rect fill="#b7d4ff" fill-rule="evenodd" height="48" rx="4" stroke="#ecf4fe" stroke-linejoin="round" stroke-width="2" width="48" x="20" y="188"/>
+  <rect fill="#0970ff" fill-rule="evenodd" height="48" rx="4" stroke="#4691f8" stroke-linejoin="round" stroke-width="2" width="48" x="20" y="132"/>
+  <rect fill="#5395ff" fill-rule="evenodd" height="48" rx="4" stroke="#8ab9fb" stroke-linejoin="round" stroke-width="2" width="48" x="20" y="76"/>
+</svg>
