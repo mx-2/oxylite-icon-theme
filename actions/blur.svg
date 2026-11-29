@@ -1,0 +1,28 @@
+<svg height="256" width="256" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="linearGradient5729" gradientTransform="matrix(12.646418 0 0 12.323168 -84.999274 -77.465102)" gradientUnits="userSpaceOnUse" x1="18.180271" x2="15.672464" xlink:href="#linearGradient2911" y1="14.206214" y2="19.299807"/>
+    <linearGradient id="linearGradient2911">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="radialGradient5332" cx="10.275363" cy="14.151872" gradientUnits="userSpaceOnUse" r="2.60757" xlink:href="#linearGradient2911"/>
+    <radialGradient id="radialGradient12" cx="128" cy="128" gradientTransform="matrix(1.0859729 -.00000005 .00000005 1.0859729 -11.004532 -11.00452)" gradientUnits="userSpaceOnUse" r="110.5">
+      <stop offset="0" stop-color="#5197fb"/>
+      <stop offset=".29129532" stop-color="#5197fb"/>
+      <stop offset=".44" stop-color="#5197fb" stop-opacity="0"/>
+      <stop offset=".5999999" stop-color="#5197fb" stop-opacity=".55"/>
+      <stop offset=".74000001" stop-color="#5197fb" stop-opacity="0"/>
+      <stop offset=".87499994" stop-color="#5197fb" stop-opacity=".301961"/>
+      <stop offset="1" stop-color="#5197fb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" fill="url(#radialGradient12)" fill-rule="evenodd" r="120"/>
+  <circle cx="128" cy="128" fill="none" r="72" stroke="#0968ef" stroke-linejoin="round" stroke-width="2"/>
+  <circle cx="128" cy="128" fill="none" r="105" stroke="#5197f9" stroke-dasharray="12 12" stroke-linejoin="round" stroke-width="2"/>
+  <g transform="matrix(10.750226 0 0 10.750226 2.644021 6.100791)">
+    <circle cx="11.660776" cy="11.339223" fill="#000100" r="2.507431" stroke="#000100" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.48834"/>
+    <circle cx="11.660776" cy="11.339222" fill="#d3d7cf" r="2.558204"/>
+    <circle cx="11.389421" cy="12.480784" fill="url(#radialGradient5332)" r="2.174049" transform="matrix(1.1716595 0 0 1.1716595 -1.643933 -3.303914)"/>
+    <ellipse cx="130.17647" cy="128.98503" rx="19.56143" ry="19.061428" style="opacity:.822064;fill:none;stroke-width:15.4282;stroke-linecap:round;stroke-linejoin:round;stroke:url(#linearGradient5729)" transform="matrix(.0930213 0 0 .0930213 -.412015 -.650386)"/>
+  </g>
+</svg>
