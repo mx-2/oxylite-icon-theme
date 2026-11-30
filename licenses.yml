@@ -7797,6 +7797,12 @@
       - file: fork.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
+- status/battery-050-profile-powersave.svg:
+    license: LGPL-3.0-or-later
+    based_on:
+      - file: battery-100.svgz
+        url: https://github.com/KDE/oxygen-icons
+        license: LGPL-3.0-or-later
 - status/battery-level-50-charging.svg:
     license: LGPL-3.0-or-later
     based_on:
