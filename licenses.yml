@@ -7428,6 +7428,15 @@
       - file: clock.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
+- status/battery-010-profile-performance.svg:
+    license: LGPL-3.0-or-later
+    based_on:
+      - file: battery-100.svgz
+        url: https://github.com/KDE/oxygen-icons
+        license: LGPL-3.0-or-later
+      - file: fork.svgz
+        url: https://github.com/KDE/oxygen-icons
+        license: LGPL-3.0-or-later
 - status/battery-level-10-charging.svg:
     license: LGPL-3.0-or-later
     based_on:
