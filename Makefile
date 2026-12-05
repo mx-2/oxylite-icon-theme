@@ -3,6 +3,7 @@ ifeq ($(PREFIX),)
 endif
 
 check:
+	./check_licenses.sh
 	./check_symlinks.sh
 	./check_svgs.sh
 
