@@ -1,0 +1,18 @@
+<svg height="256" viewBox="0 0 256 256" width="256" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="linearGradient3533" gradientUnits="userSpaceOnUse" x1="153.11401" x2="152.4827" y1="207.99944" y2="23.294344">
+      <stop offset="0" stop-color="#0968ef"/>
+      <stop offset="1" stop-color="#aecffc"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4090" gradientUnits="userSpaceOnUse" x1="211.002052" x2="211.002052" y1="-173.03473" y2="-139.912438">
+      <stop offset="0" stop-color="#f00"/>
+      <stop offset="1" stop-color="#ff8080"/>
+    </linearGradient>
+  </defs>
+  <path d="m13.882209 207.28614 225.938361-153.434132" fill="none" stroke="url(#linearGradient3533)" stroke-width="14"/>
+  <g id="g4" transform="translate(23.557276 -97.47409)">
+    <rect fill="url(#linearGradient4090)" height="42.6656" rx=".55036" ry=".664752" stroke-width="2" transform="scale(1 -1)" width="42.6656" x="189.10179" y="-178.84384"/>
+    <rect fill="#ffbfbf" height="21.333599" rx=".82557" ry=".997164" stroke-width="2" transform="scale(1 -1)" width="21.333599" x="199.7682" y="-168.17744"/>
+  </g>
+  <use transform="translate(-211.99187 139.918)" xlink:href="#g4"/>
+</svg>
