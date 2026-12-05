@@ -9357,6 +9357,15 @@
       - file: go-down.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
+- status/stock_task-assigned-to.svg:
+    license: LGPL-3.0-or-later
+    based_on:
+      - file: mail-task.svgz
+        url: https://github.com/KDE/oxygen-icons
+        license: LGPL-3.0-or-later
+      - file: go-down.svgz
+        url: https://github.com/KDE/oxygen-icons
+        license: LGPL-3.0-or-later
 - status/stopwatch.svg:
     license: LGPL-3.0-or-later
     based_on:
