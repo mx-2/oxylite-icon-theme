@@ -1324,7 +1324,7 @@
       - file: preferences-desktop-font.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- actions/insert-textbox.svg:
+- actions/insert-text-box.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: list-add.svgz
@@ -2071,7 +2071,7 @@
       - file: zoom-select.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- actions/send-signal.svg:
+- actions/send_signal.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: applications-system.svgz
@@ -3782,15 +3782,6 @@
     based_on:
       - url: https://commons.wikimedia.org/wiki/File:Thunar.svg
         license: GPL-2.0-or-later
-- apps/org.xfce.terminal-settings.svg:
-    license: LGPL-3.0-or-later
-    based_on:
-      - file: preferences-system.svgz
-        url: https://github.com/KDE/oxygen-icons
-        license: LGPL-3.0-or-later
-      - file: utilities-terminal.svgz
-        url: https://github.com/KDE/oxygen-icons
-        license: LGPL-3.0-or-later
 - apps/osd-sbs-left.svg:
     license: LGPL-3.0-or-later
     based_on:
@@ -4367,8 +4358,6 @@
         license: LGPL-3.0-or-later
 - categories/emoji-travel.svg:
     license: LGPL-2.0-or-later or CC-BY-SA-4.0
-- categories/leaf.svg:
-    license: LGPL-2.0-or-later or CC-BY-SA-4.0
 - categories/objects.svg:
     license: LGPL-2.0-or-later or CC-BY-SA-4.0
 - categories/preferences-calendar-and-tasks.svg:
@@ -4662,17 +4651,6 @@
       - file: input-touchpad.svg
         url: https://github.com/GNOME/adwaita-icon-theme/tree/gnome-3-13/src/fullcolor
         license: LGPL-3.0
-- devices/input-touchpad-on.svg:
-    license: LGPL-3.0
-    based_on:
-      - file: input-touchpad.svg
-        url: https://github.com/GNOME/adwaita-icon-theme/tree/gnome-3-13/src/fullcolor
-        license: LGPL-3.0
-      - url: https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/blob/44.0/Adwaita/symbolic/emblems/emblem-default-symbolic.svg
-        license: LGPL-3.0
-      - file: help-about.svgz
-        url: https://github.com/KDE/oxygen-icons
-        license: LGPL-3.0-or-later
 - devices/input-touchscreen.svg:
     license: LGPL-3.0-or-later
     based_on:
@@ -5286,7 +5264,7 @@
       - file: emblem-link.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- mimetypes/aplication-vnd.iccprofile.svg:
+- mimetypes/application-vnd.iccprofile.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: edit-opacity.svg
@@ -6042,7 +6020,7 @@
         license: LGPL-3.0-or-later
       - url: https://github.com/LibreOffice/core/blob/8900a3469e1263280ffc052993ef34e3a4bcd4bc/sysui/desktop/icons/hicolor/scalable/apps/calc.svg
         license: LGPL-3.0-or-later
-- mimetypes/text-dockerfile.svg:
+- mimetypes/text-x-dockerfile.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: text-plain.svgz
@@ -7004,7 +6982,7 @@
       - file: go-down.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- status/network-computer.svg:
+- places/network-computer.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: network-server.svgz
@@ -7013,10 +6991,6 @@
       - file: video-display.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- status/object-locked.svg:
-    license: LGPL-2.0-or-later or CC-BY-SA-4.0
-- status/object-unlocked.svg:
-    license: LGPL-2.0-or-later or CC-BY-SA-4.0
 - places/network-server.svg:
     license: LGPL-3.0-or-later
     based_on:
@@ -8039,7 +8013,7 @@
       - file: clock.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- status/battery-080-profile-performance.svg:
+- status/battery-080-charging-profile-performance.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: battery-100.svgz
@@ -8406,7 +8380,7 @@
       - file: edit-delete.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- status/input-keyboard-virtual-off.svg:
+- status/input-keyboard-virtual-on.svg:
     license: LGPL-3.0-or-later
     based_on:
       - file: input-keyboard.svgz
@@ -8416,6 +8390,17 @@
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
       - file: window-close.svgz
+        url: https://github.com/KDE/oxygen-icons
+        license: LGPL-3.0-or-later
+- status/input-touchpad-on.svg:
+    license: LGPL-3.0
+    based_on:
+      - file: input-touchpad.svg
+        url: https://github.com/GNOME/adwaita-icon-theme/tree/gnome-3-13/src/fullcolor
+        license: LGPL-3.0
+      - url: https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/blob/44.0/Adwaita/symbolic/emblems/emblem-default-symbolic.svg
+        license: LGPL-3.0
+      - file: help-about.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
 - status/keyboard-brightness.svg:
@@ -8469,6 +8454,8 @@
       - file: go-up.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
+- status/leaf.svg:
+    license: LGPL-2.0-or-later or CC-BY-SA-4.0
 - status/location-services-disabled.svg:
     license: LGPL-3.0-or-later
     based_on:
@@ -9090,6 +9077,10 @@
       - file: edit-delete.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
+- status/object-locked.svg:
+    license: LGPL-2.0-or-later or CC-BY-SA-4.0
+- status/object-unlocked.svg:
+    license: LGPL-2.0-or-later or CC-BY-SA-4.0
 - status/orientation-landscape-inverse.svg:
     license: LGPL-3.0-or-later
     based_on:
@@ -9126,7 +9117,7 @@
       - file: input-tablet.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
-- apps/plasmavault_error.svg:
+- status/plasmavault_error.svg:
     license: LGPL-3.0
     based_on:
       - file: folders.svg
