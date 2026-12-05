@@ -1,0 +1,18 @@
+<svg height="256" viewBox="0 0 256 256" width="256" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="linearGradient3533" gradientUnits="userSpaceOnUse" x1="153.11401" x2="152.4827" y1="207.99944" y2="23.294344">
+      <stop offset="0" stop-color="#0968ef"/>
+      <stop offset="1" stop-color="#aecffc"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6" gradientUnits="userSpaceOnUse" x1="210.43459127344" x2="210.43459127344" y1="175.78128586037" y2="139.24080316899">
+      <stop offset="0" stop-color="#f00"/>
+      <stop offset="1" stop-color="#ff8080"/>
+    </linearGradient>
+  </defs>
+  <path d="m27.999997 199.95495h100.000003v-139.917998h99.99187" fill="none" stroke="url(#linearGradient3533)" stroke-width="14"/>
+  <g id="g4" transform="translate(17.557276 -97.47409)">
+    <circle cx="210.43459" cy="157.51105" fill="url(#linearGradient6)" fill-rule="evenodd" r="21.332401"/>
+    <circle cx="210.435" cy="157.51065" fill="#ffbfbf" fill-rule="evenodd" r="10.666794"/>
+  </g>
+  <use transform="translate(-199.99187 139.918)" xlink:href="#g4"/>
+</svg>
