@@ -3086,6 +3086,10 @@
       - file: smartphone.svgz
         url: https://github.com/KDE/oxygen-icons
         license: LGPL-3.0-or-later
+- apps/kdenlive.svg:
+    license: LGPL-3.0-or-later
+    based on:
+      - url: https://github.com/KDE/kdenlive/blob/master/data/pics/kdenlive-logo.png
 - apps/kgeography.svg:
     license: GPL-2.0-or-later
     based_on:
