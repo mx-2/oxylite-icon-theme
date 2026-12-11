@@ -3304,7 +3304,8 @@
 - apps/kdenlive.svg:
     license: LGPL-3.0-or-later
     based on:
-      - url: https://github.com/KDE/kdenlive/blob/master/data/pics/kdenlive-logo.png
+      - file: video-x-generic.svg
+        license: LGPL-3.0-or-later
 - apps/kgeography.svg:
     license: GPL-2.0-or-later
     based_on:
