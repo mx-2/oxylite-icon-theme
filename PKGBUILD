@@ -1,5 +1,5 @@
 pkgname=oxylite-icon-theme
-pkgver=1.2.1
+pkgver=1.3.0
 pkgrel=1
 pkgdesc="A skeuomorphic SVG icon theme"
 arch=(any)
