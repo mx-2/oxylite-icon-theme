@@ -15,6 +15,14 @@ check_symlinks() {
             echo "Symlink \"$file\" is broken and points to \"$prefix/$target\"" \
                 | tee /dev/stderr
         elif [[ -L "$prefix/$target" ]]; then
+            # Exceptions for recoloring
+            if [[ "$file" == "places/stock_folder.svg" ]]; then
+                continue
+            fi
+            if [[ "$file" == "mimetypes/inode-directory.svg" ]]; then
+                continue
+            fi
+
             echo "Symlink \"$file\" points to other symlink \"$prefix/$target\"" \
                 | tee /dev/stderr
         fi

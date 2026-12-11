@@ -18,7 +18,9 @@ tar: check
 	        cp -ar "$${d}" "oxylite/"; \
 	    done; \
 	\
-	    cp index.theme licenses.yml README.md oxylite/; \
+	    cp index.theme licenses.yml README.md \
+	        render_pngs.sh recolor_folders.py \
+	        oxylite/; \
 	\
 	    tar -c --owner=0 --group=0 \
 	    --mode='u=rwX,g=rX,o=rX' \
@@ -28,28 +30,7 @@ tar: check
 	)
 
 png: check
-	( \
-	    mkdir -p oxylite-png; \
-	\
-	    for d in actions apps categories devices emblems emotes \
-	        mimetypes places preferences status ui; \
-	    do \
-	        mkdir -p "oxylite-png/$${d}"; \
-	        for svg in "$${d}/"*.svg; do \
-	            if [[ -h $${svg} ]]; then \
-	                ln -s "$$(readlink $${svg} | sed 's/\.svg/\.png/')" \
-	                    "oxylite-png/$${svg/.svg/.png}"; \
-	            elif [[ -f $${svg} ]]; then \
-	                rsvg-convert \
-	                    --output="oxylite-png/$${svg/.svg/.png}" "$${svg}"; \
-	            fi; \
-	        done; \
-	    done; \
-	\
-	    cp index.theme licenses.yml README.md oxylite-png/; \
-	    sed -i 's/Name=Oxylite icons/Name=Oxylite PNG icons/' \
-	        oxylite-png/index.theme; \
-	)
+	./render_pngs.sh
 
 tar_png: png
 	( \
@@ -75,6 +56,8 @@ install:
 	\
 	    install -m 644 index.theme "$${prefix}/index.theme"; \
 	    install -m 644 licenses.yml "$${prefix}/licenses.yml"; \
+	    install -m 755 render_pngs.sh "$${prefix}/render_pngs.sh"; \
+	    install -m 755 recolor_folders.py "$${prefix}/recolor_folders.py"; \
 	    install -m 644 README.md "$${prefix}/README.md"; \
 	)
 
