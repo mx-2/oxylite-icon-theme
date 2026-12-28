@@ -31,6 +31,9 @@ check_svgs() {
         if grep -q 'data:image' "$file"; then
             echo "\"$file\" contains pixel image" | tee /dev/stderr
         fi
+        if grep -q 'feFlood|feComposite|feOffset|feColorMatrix' "$file"; then
+            echo "\"$file\" contains complex filter effect" | tee /dev/stderr
+        fi
     done
 }
 

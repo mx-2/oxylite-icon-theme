@@ -11,7 +11,9 @@ check_symlinks() {
         target="$(readlink "$file")"
         # shellcheck disable=SC2001
         prefix="$(echo "$file" | sed 's,/[^/]*$,,')"
-        if [[ ! -f "$prefix/$target" ]]; then
+        if [[ "$target" == /* ]]; then
+            echo "Symlink \"$file\" contains absolute path" | tee /dev/stderr
+        elif [[ ! -f "$prefix/$target" ]]; then
             echo "Symlink \"$file\" is broken and points to \"$prefix/$target\"" \
                 | tee /dev/stderr
         elif [[ -L "$prefix/$target" ]]; then
